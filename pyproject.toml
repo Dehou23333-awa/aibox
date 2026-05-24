@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aibox"
+version = "0.1.0"
+description = "Export Python functions to Claude Skills easily"
+authors = [{name = "AI Developer", email = "ai@example.com"}]
+dependencies = [
+    "pydantic>=2.0.0",
+    "click>=8.0.0"
+]
+requires-python = ">=3.8"
+
+[tool.setuptools]
+packages = ["aibox", "aibox_cli", "aibox.core", "aibox_cli.commands", "aibox_cli.utils"]
+
+[project.scripts]
+aibox = "aibox_cli.main:cli"
